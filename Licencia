@@ -1,0 +1,13 @@
+
+---
+### 🛠️ 3. Crear Instalador Profesional (Inno Setup)
+Inno Setup es el estándar gratuito para instaladores en Windows.
+
+#### Paso A: Instalar Inno Setup
+1. Descarga desde: [jrsoftware.org/isdl.php](https://jrsoftware.org/isdl.php)
+2. Instala con opciones por defecto.
+
+#### Paso B: Compilar tu `.exe` con PyInstaller (si no lo has hecho)
+```powershell
+cd C:\Navegador
+python -m PyInstaller --onefile --windowed --name MiNavegador navegador.py

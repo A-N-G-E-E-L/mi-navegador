@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyQt / Qt
+*.qmlc
+
+# PyInstaller - NO subir compilados
+dist/
+build/
+*.spec
+
+# Datos de usuario (privacidad)
+historial.json
+marcadores.json
+easylist_cache.txt
+
+# IDEs
+.vscode/
+.idea/
+*.swp
